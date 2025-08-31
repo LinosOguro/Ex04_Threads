@@ -14,7 +14,5 @@ public class Principal {
 			CorridaController t = new CorridaController("Sapo " + (i + 1), distCorrida, saltoMax);
 			t.start();
 		}
-		
 	}
-
 }
